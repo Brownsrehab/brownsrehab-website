@@ -66,3 +66,28 @@
 .treatments-section .hero-video {
     border-radius: 14px;
 }
+/* MOBILE NAVIGATION BUTTON FIX */
+
+@media (max-width: 780px) {
+
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1002;
+    min-width: 44px;
+    min-height: 44px;
+    cursor: pointer;
+    pointer-events: auto;
+  }
+
+  .main-nav {
+    z-index: 1001;
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+}
